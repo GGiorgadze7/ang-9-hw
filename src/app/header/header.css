@@ -1,0 +1,28 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #454040;
+    height: 100px;
+}
+
+
+
+header ul {
+  width: 100%;
+  display: flex;
+  gap: 20px ;
+}
+
+a {
+    color: #D8D365;
+    font-size: 22px;
+}
+
+.active {
+    background-color: #343232;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
